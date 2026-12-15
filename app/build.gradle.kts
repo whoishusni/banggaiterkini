@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-  namespace = "com.example.banggaiterkini"
+  namespace = "com.banggaiterkini.app"
   compileSdk = 37
   defaultConfig {
     applicationId = "com.banggaiterkini.app"

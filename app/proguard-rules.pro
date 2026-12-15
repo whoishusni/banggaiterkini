@@ -9,13 +9,13 @@
     kotlinx.serialization.KSerializer serializer(...);
 }
 
--keep,includedescriptorclasses class com.example.banggaiterkini.**$$serializer { *; }
--keepclassmembers class com.example.banggaiterkini.** {
+-keep,includedescriptorclasses class com.banggaiterkini.app.**$$serializer { *; }
+-keepclassmembers class com.banggaiterkini.app.** {
     *** Companion;
 }
--keepclasseswithmembers class com.example.banggaiterkini.** {
+-keepclasseswithmembers class com.banggaiterkini.app.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 
 # Keep WorkManager worker
--keep class com.example.banggaiterkini.notifications.NewsCheckWorker { *; }
+-keep class com.banggaiterkini.app.notifications.NewsCheckWorker { *; }
